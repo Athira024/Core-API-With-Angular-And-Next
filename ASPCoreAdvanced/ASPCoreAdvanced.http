@@ -1,0 +1,6 @@
+@ASPCoreAdvanced_HostAddress = http://localhost:5065
+
+GET {{ASPCoreAdvanced_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
